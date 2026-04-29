@@ -19,6 +19,16 @@ gem "bootsnap", require: false
 gem "kamal", require: false
 gem "thruster", require: false
 gem "image_processing", "~> 1.2"
+gem "faker"
+gem "rspec-rails"
+gem "factory_bot_rails"
+gem "sidekiq"
+gem "redis"
+gem "pundit"
+gem "kaminari"
+gem "simple_form"
+gem "ransack"
+gem "dotenv-rails"
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
